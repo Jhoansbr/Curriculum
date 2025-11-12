@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Portafolio profesional de estudiante con información sobre experiencia, proyectos y contacto." />
+    <title>Hoja de Vida | Portafolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="brand">
+        <span class="brand__logo" aria-label="Logotipo personal">
+          <img class="brand__logo-img" src="logo.png" alt="Logotipo de Jhoan S. Blanco" />
+        </span>
+      </div>
+      <nav class="nav" aria-label="Navegación principal">
+        <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu">
+          <span class="nav__toggle-line"></span>
+          <span class="nav__toggle-line"></span>
+          <span class="nav__toggle-line"></span>
+        </button>
+        <ul class="nav__menu" id="navMenu">
+          <li><a class="nav__link" href="#inicio">Inicio</a></li>
+          <li><a class="nav__link" href="#acerca">Acerca de</a></li>
+          <li><a class="nav__link" href="#proyectos">Mis proyectos</a></li>
+          <li><a class="nav__link" href="#contacto">Contácteme</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" id="themeToggle" aria-label="Cambiar tema">
+        <span class="theme-toggle__icon">☀️</span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio" aria-labelledby="heroTitle">
+        <div class="hero__inner">
+          <div class="hero__content">
+            <div class="hero__badge" role="note">
+              <span class="hero__badge-icon" aria-hidden="true">🧑‍💻</span>
+              Disponible para nuevos retos
+            </div>
+            <p class="hero__subtitle">Hola, soy</p>
+            <h1 class="hero__title" id="heroTitle">Jhoan Sebastian Blanco Rincon</h1>
+            <p class="hero__description">
+              Soy estudiante de Ingeniería en Sistemas y desarrollador web apasionado por crear experiencias digitales modernas,
+              funcionales y accesibles. Disfruto transformar ideas en soluciones reales con tecnologías como Spring Boot,
+              Django, React y Node.js.
+            </p>
+            <p class="hero__description hero__description--secondary">
+              Explora mi trabajo y descubre cómo combino creatividad y lógica para construir proyectos con impacto.
+            </p>
+            <div class="hero__tags" aria-label="Especialidades principales">
+              <span class="chip">Spring Boot</span>
+              <span class="chip">Django</span>
+              <span class="chip">React</span>
+              <span class="chip">Node.js</span>
+            </div>
+            <div class="hero__actions">
+              <a class="button button--primary" href="#proyectos">Ver proyectos</a>
+              <a class="button button--outline" href="#contacto">Contáctame</a>
+            </div>
+          </div>
+          <div class="hero__image-wrapper">
+            <img class="hero__image" src="foto.png" alt="Fotografía profesional de Jhoan Sebastian Blanco Rincon" />
+          </div>
+        </div>
+        <a class="hero__scroll" href="#acerca" aria-label="Desplázate a la sección Acerca de">
+          <span class="hero__scroll-icon" aria-hidden="true">↓</span>
+          <span class="hero__scroll-text">Sigue explorando</span>
+        </a>
+      </section>
+
+      <section class="about section section--full" id="acerca" aria-labelledby="aboutTitle">
+        <div class="section__inner">
+          <div class="section__header">
+            <h2 class="section__title" id="aboutTitle">Acerca de mí</h2>
+            <p class="section__subtitle">Conoce mi trayectoria profesional y personal.</p>
+          </div>
+          <div class="about__grid">
+            <article class="card card--accent">
+              <h3 class="card__title">Perfil profesional</h3>
+              <p class="card__text">
+                Soy estudiante de Ingeniería en Sistemas en la Universidad Simón Bolívar, con enfoque en el desarrollo de
+                aplicaciones web utilizando tecnologías modernas como Spring Boot, Django, Node.js y React. Me caracterizo por
+                la responsabilidad, el trabajo colaborativo y un compromiso constante con el aprendizaje y la innovación.
+              </p>
+            </article>
+            <article class="card">
+              <h3 class="card__title">Habilidades clave</h3>
+              <div class="skills-grid">
+                <span class="skill-badge">Java · Spring Boot</span>
+                <span class="skill-badge">Python · Django</span>
+                <span class="skill-badge">JavaScript · Node.js</span>
+                <span class="skill-badge">React</span>
+                <span class="skill-badge">MySQL · PostgreSQL</span>
+                <span class="skill-badge">Git & GitHub</span>
+                <span class="skill-badge">Metodologías ágiles</span>
+                <span class="skill-badge">Comunicación efectiva</span>
+                <span class="skill-badge">Liderazgo y trabajo en equipo</span>
+              </div>
+            </article>
+            <article class="card">
+              <h3 class="card__title">Educación</h3>
+              <p class="card__text">
+                Formación académica y cursos complementarios que refuerzan mis habilidades técnicas y blandas orientadas a resultados.
+              </p>
+              <ul class="timeline" aria-label="Experiencia académica y logros">
+                <li class="timeline__item">
+                  <span class="timeline__year">2025</span>
+                  <p class="timeline__description">Ingeniería en Sistemas – Universidad Simón Bolívar (7.º semestre en curso).</p>
+                </li>
+                <li class="timeline__item">
+                  <span class="timeline__year">2024</span>
+                  <p class="timeline__description">Curso de Programación Intermedia – Programa Talento Tech del MinTIC.</p>
+                </li>
+                <li class="timeline__item">
+                  <span class="timeline__year">2023</span>
+                  <p class="timeline__description">Curso de Programación con Python – MinTIC y Universidad Distrital Francisco José de Caldas.</p>
+                </li>
+                <li class="timeline__item">
+                  <span class="timeline__year">2023</span>
+                  <p class="timeline__description">Curso de Marco Web Django – Meta a través de Coursera.</p>
+                </li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="projects section section--full" id="proyectos" aria-labelledby="projectsTitle">
+        <div class="section__inner">
+          <div class="section__header">
+            <h2 class="section__title" id="projectsTitle">Mis proyectos</h2>
+            <p class="section__subtitle">Explora algunos trabajos destacados en los que he participado.</p>
+          </div>
+          <div class="projects__grid">
+            <article class="project-card">
+              <span class="project-card__icon" aria-hidden="true">📊</span>
+              <div class="project-card__content">
+                <h3 class="project-card__title">Sistema de reservas para restaurantes</h3>
+                <p class="project-card__description">
+                  Aplicación web universitaria para gestionar reservas, selección de platos y registro de pedidos en línea. Optimiza la logística interna de los restaurantes y mejora la experiencia del cliente.
+                </p>
+              </div>
+              <div class="project-card__tags">
+                <span class="tag">Spring Boot</span>
+                <span class="tag">Thymeleaf</span>
+                <span class="tag">MySQL</span>
+              </div>
+              <a class="project-card__cta" href="#contacto" aria-label="Solicitar información sobre el sistema de reservas">Solicitar case study</a>
+            </article>
+            <article class="project-card">
+              <span class="project-card__icon" aria-hidden="true">🎓</span>
+              <div class="project-card__content">
+                <h3 class="project-card__title">Aplicación móvil de finanzas personales (Finsight)</h3>
+                <p class="project-card__description">
+                  Proyecto enfocado en el control y análisis de finanzas personales con visualización de reportes y presupuestos. Diseñado con una interfaz intuitiva para una gestión financiera accesible.
+                </p>
+              </div>
+              <div class="project-card__tags">
+                <span class="tag">Flutter</span>
+                <span class="tag">Node.js</span>
+                <span class="tag">PostgreSQL</span>
+              </div>
+              <a class="project-card__cta" href="#contacto" aria-label="Solicitar información sobre Finsight">Más detalles</a>
+            </article>
+            <article class="project-card">
+              <span class="project-card__icon" aria-hidden="true">✅</span>
+              <div class="project-card__content">
+                <h3 class="project-card__title">Sistema POS con facturación electrónica</h3>
+                <p class="project-card__description">
+                  Solución integral de punto de venta para gestionar productos, ventas y facturación electrónica mediante consumo de APIs, enfocada en negocios que requieren control y automatización.
+                </p>
+              </div>
+              <div class="project-card__tags">
+                <span class="tag">Java</span>
+                <span class="tag">React</span>
+                <span class="tag">APIs REST</span>
+              </div>
+              <a class="project-card__cta" href="#contacto" aria-label="Solicitar información sobre el sistema POS">Conocer proyecto</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact section section--full" id="contacto" aria-labelledby="contactTitle">
+        <div class="section__inner">
+          <div class="section__header">
+            <h2 class="section__title" id="contactTitle">Contácteme</h2>
+            <p class="section__subtitle">¿Quieres trabajar conmigo? Completa el formulario y te responderé lo antes posible.</p>
+          </div>
+          <div class="contact__grid">
+            <div class="contact__info" aria-label="Información de contacto directa">
+              <article class="contact-card">
+                <span class="contact-card__icon" aria-hidden="true">✉️</span>
+                <div>
+                  <h3 class="contact-card__title">Correo</h3>
+                  <a class="contact-card__link" href="mailto:Jhoansbr2004@gmail.com">Jhoansbr2004@gmail.com</a>
+                </div>
+              </article>
+              <article class="contact-card">
+                <span class="contact-card__icon" aria-hidden="true">💼</span>
+                <div>
+                  <h3 class="contact-card__title">LinkedIn</h3>
+                  <a class="contact-card__link" href="https://www.linkedin.com/in/jhoanblanco2004" target="_blank" rel="noopener noreferrer">linkedin.com/in/jhoanblanco2004</a>
+                </div>
+              </article>
+              <article class="contact-card">
+                <span class="contact-card__icon" aria-hidden="true">🐱</span>
+                <div>
+                  <h3 class="contact-card__title">GitHub</h3>
+                  <a class="contact-card__link" href="https://github.com/Jhoansbr" target="_blank" rel="noopener noreferrer">github.com/Jhoansbr</a>
+                </div>
+              </article>
+              <article class="contact-card">
+                <span class="contact-card__icon" aria-hidden="true">📞</span>
+                <div>
+                  <h3 class="contact-card__title">Teléfono</h3>
+                  <a class="contact-card__link" href="tel:+573028521021">+57 302 852 1021</a>
+                </div>
+              </article>
+              <article class="contact-card">
+                <span class="contact-card__icon" aria-hidden="true">📍</span>
+                <div>
+                  <h3 class="contact-card__title">Ubicación</h3>
+                  <p class="contact-card__text">Cúcuta, Colombia · Remoto</p>
+                </div>
+              </article>
+            </div>
+            <form class="contact__form" id="contactForm" novalidate>
+              <div class="form__group">
+                <label class="form__label" for="name">Nombre completo</label>
+                <input class="form__input" type="text" id="name" name="name" placeholder="Tu nombre" required />
+                <span class="form__error" data-error-for="name"></span>
+              </div>
+              <div class="form__group">
+                <label class="form__label" for="email">Correo electrónico</label>
+                <input class="form__input" type="email" id="email" name="email" placeholder="tu@email.com" required />
+                <span class="form__error" data-error-for="email"></span>
+              </div>
+              <div class="form__group">
+                <label class="form__label" for="message">Mensaje</label>
+                <textarea class="form__input form__input--textarea" id="message" name="message" rows="4" placeholder="Cuéntame sobre tu proyecto" required></textarea>
+                <span class="form__error" data-error-for="message"></span>
+              </div>
+              <div class="form__actions">
+                <button class="button button--primary form__submit" type="submit">Enviar mensaje</button>
+              </div>
+              <p class="form__success" id="formSuccess" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p class="footer__text">© <span id="currentYear"></span> Jhoan Sebastian Blanco Rincon. Todos los derechos reservados.</p>
+      <div class="footer__links">
+        <a class="footer__link" href="https://github.com/Jhoansbr" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a class="footer__link" href="https://www.linkedin.com/in/jhoanblanco2004" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a class="footer__link" href="mailto:Jhoansbr2004@gmail.com">Email</a>
+      </div>
+    </footer>
+
+    <button class="scroll-top" id="scrollTop" aria-label="Volver al inicio">
+      ↑
+    </button>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
+
